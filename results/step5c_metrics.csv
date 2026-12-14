@@ -1,0 +1,7 @@
+Model,Threshold,Precision,Recall,F1,PR-AUC,Accuracy
+Logistic Regression,default (0.50),0.171,0.998,0.292,0.51,0.949
+Logistic Regression,tuned (0.98),0.715,0.579,0.64,0.51,0.993
+Random Forest,default (0.50),0.269,0.981,0.422,0.803,0.972
+Random Forest,tuned (0.98),1.0,0.611,0.759,0.803,0.996
+Gradient Boosting,default (0.50),0.26,0.978,0.411,0.814,0.97
+Gradient Boosting,tuned (0.99),1.0,0.622,0.767,0.814,0.996

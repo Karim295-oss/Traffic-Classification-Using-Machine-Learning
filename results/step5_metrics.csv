@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (Bot),Recall (Bot),F1 (Bot),PR-AUC,Train time (s)
+Dummy (always benign),0.992,0.0,0.0,0.0,0.008,0.138
+Logistic Regression,0.948,0.028,0.159,0.047,0.04,2.617
+Random Forest,0.964,0.042,0.157,0.066,0.096,12.764
+Gradient Boosting,0.963,0.04,0.157,0.064,0.098,16.712

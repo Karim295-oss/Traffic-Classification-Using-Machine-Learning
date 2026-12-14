@@ -1,0 +1,4 @@
+Experiment,Precision,Recall,F1,PR-AUC
+"A: random split, our 23 features",0.262,0.986,0.414,0.804
+"B: time split, all columns except port",0.869,0.159,0.269,0.164
+"C: time split, our features + port",0.098,0.142,0.116,0.265

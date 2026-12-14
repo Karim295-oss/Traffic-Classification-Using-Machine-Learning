@@ -1,0 +1,19 @@
+flow,row_id,prob,feature,value,benign_median,logodds_change
+Caught bot,132829.0,0.998,Bwd Packet Length Mean,6.0,92.2,12.23
+Caught bot,132829.0,0.998,Flow IAT Max,496506.0,31181.0,11.22
+Caught bot,132829.0,0.998,PSH Flag Count,1.0,0.0,10.23
+Caught bot,132829.0,0.998,Total Backward Packets,3.0,2.0,4.84
+Caught bot,132829.0,0.998,Total Length of Bwd Packets,18.0,158.0,3.03
+Caught bot,132829.0,0.998,Total Fwd Packets,3.0,2.0,0.0
+Missed bot (borderline),107798.0,0.959,Bwd Packet Length Mean,6.0,92.2,9.28
+Missed bot (borderline),107798.0,0.959,Flow IAT Std,0.0,140.8734657,6.36
+Missed bot (borderline),107798.0,0.959,Flow Duration,21.0,32321.0,5.28
+Missed bot (borderline),107798.0,0.959,Packet Length Std,0.0,32.33161507,4.75
+Missed bot (borderline),107798.0,0.959,Flow IAT Mean,21.0,16146.0,3.73
+Missed bot (borderline),107798.0,0.959,Flow Bytes/s,571428.5714,5245.901639,2.72
+Missed bot (normal-looking),63730.0,0.006,PSH Flag Count,1.0,0.0,1.02
+Missed bot (normal-looking),63730.0,0.006,Bwd Packet Length Mean,44.66666667,92.2,1.01
+Missed bot (normal-looking),63730.0,0.006,Total Backward Packets,3.0,2.0,0.6
+Missed bot (normal-looking),63730.0,0.006,Total Length of Bwd Packets,134.0,158.0,0.13
+Missed bot (normal-looking),63730.0,0.006,Total Length of Fwd Packets,207.0,70.0,0.0
+Missed bot (normal-looking),63730.0,0.006,Total Fwd Packets,4.0,2.0,0.0
